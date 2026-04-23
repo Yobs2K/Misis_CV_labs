@@ -1,0 +1,10 @@
+opencv-python
+numpy
+matplotlib
+ultralytics
+fiftyone
+torch
+torchvision
+torchaudio
+scikit-learn
+joblib
